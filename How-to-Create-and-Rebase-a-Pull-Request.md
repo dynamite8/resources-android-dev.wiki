@@ -57,13 +57,16 @@ Note that you may have several commits and that is perfectly fine.  Many more co
 Your pull requests can become stale very quickly as they were based on a forked copy at one time.
 
 1. Add the official repo as a remote (first time only)
-   `git remote add wit https://github.com/edx/edx-platform.git`
-1. Checkout the master branch `git checkout master`
-2. Grab the updated changes from repository `git fetch`
-3. `git pull --rebase origin master`
-4. Checkout your working branch `git checkout <branch name>`
-5. Pull in changes from master to your branch `git rebase master`
-6. Upload your changes to the repo `git push -f`
+   `git remote add wit https://github.com/dynamite8/resources-android-dev.git`
+2. Fetch the latest version of master
+   `git fetch wit`
+3. Perform rebase, but make sure you are on the branch you want to rebase
+   ```
+   git checkout <your branch name>
+   git rebase wit/master
+   ```
+4. Resolve any conflicts if any by checking `git status` and do `git rebase --continue` when you are done resolving the conflicts.
+5. Upload your changes to the repo `git push -f`
 
 
 ## Reference
