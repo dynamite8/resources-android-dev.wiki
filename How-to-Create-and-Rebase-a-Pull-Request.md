@@ -4,6 +4,7 @@
 1. Fork the target repo to your own account.
 2. Clone the repo to your local machine.
 
+[For a video tutorial, click here.](https://youtu.be/xX-C4fj8ETs)
 
 ### Creating a branch for your changes
 
@@ -18,6 +19,7 @@
 
   `git push --set-upstream origin <branch name>`
 
+[For a video tutorial, click here.](https://youtu.be/U_ClKG8cviw)
 
 ### Making and committing changes
 
@@ -29,10 +31,14 @@ Your commit message should indicate the issue that you're working on.  This is v
   
    Example: `git commit -m "Fixes #3: Updated readme file"`
 
+[For a video tutorial, click here.](https://youtu.be/Lkk8A_wbkIs)
+
 
 ### Creating a pull request
 
 1. Use the diff viewer on GitHub to create a pull request via a discussion.
+
+[For a video tutorial, click here.](https://youtu.be/lOvOEQdWQvw)
 
 
 ### During code reviews
