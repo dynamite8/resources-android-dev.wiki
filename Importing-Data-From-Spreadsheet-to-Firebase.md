@@ -1,0 +1,1 @@
+[Spreadsheet data to Firebase Tutorial](https://medium.com/@Tiptopgs/importing-data-from-spreadsheet-into-firebase-5595cea0cd6a)
